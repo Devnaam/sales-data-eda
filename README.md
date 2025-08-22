@@ -18,3 +18,4 @@ Comprehensive exploratory data analysis of global sales data to uncover business
 - **Jupyter Notebook** - Interactive development
 
 ## 📁 Project Structure
+<img width="400" height="213" alt="image" src="https://github.com/user-attachments/assets/c8e803d5-40ff-45c8-bf02-c358a6a4085d" />
