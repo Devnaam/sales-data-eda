@@ -18,11 +18,3 @@ Comprehensive exploratory data analysis of global sales data to uncover business
 - **Jupyter Notebook** - Interactive development
 
 ## 📁 Project Structure
-sales-data-eda/
-├── data/
-│ ├── raw/ # Original datasets
-│ └── processed/ # Cleaned datasets
-├── notebooks/ # Jupyter notebooks
-├── src/ # Python scripts
-├── reports/ # Generated reports and figures
-└── docs/ # Documentation
